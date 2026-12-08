@@ -34,6 +34,7 @@ export const NAV_ITEMS: NavItem[] = [
   { href: "/assistant", label: "AI Assistant", icon: Sparkles, group: "synthesis" },
   { href: "/compare", label: "Paper Comparison", icon: Columns2, group: "synthesis" },
   { href: "/explorer", label: "Knowledge Explorer", icon: Network, group: "synthesis" },
+  { href: "/review", label: "Literature Review", icon: BookOpen, group: "synthesis" },
   { href: "/settings", label: "Settings", icon: Settings, group: "system" },
 ];
 
